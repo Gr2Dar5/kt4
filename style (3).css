@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.controls {
+    text-align: center;
+}
+
+.switcher-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+    user-select: none;
+    margin-right: 10px;
+}
+
+.switcher-btn.active {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.grid-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.grid-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.grid-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.grid-header p {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    padding: 20px;
+}
+
+.grid-item {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #e74c3c;
+    margin-bottom: 20px;
+    display: inline-block;
+    position: relative;
+}
+
+.number::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background: #e74c3c;
+}
+
+.grid-item h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.grid-item p {
+    color: #7f8c8d;
+    line-height: 1.8;
+}
+
+.site-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin-top: 10px;
+}
+
+/* Специфичные стили для разных устройств */
+body.desktop-view {
+    width: 100vw;
+    height: 100vh;
+}
+
+body.mobile-view {
+    width: 360px;
+    height: 640px;
+}
+
+body.tablet-view {
+    width: 800px;
+    height: 600px;
+}
